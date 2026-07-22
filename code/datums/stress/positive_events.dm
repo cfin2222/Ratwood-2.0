@@ -421,3 +421,8 @@
 	timer = 1 MINUTES
 	stressadd = -2
 	desc = list(span_blue("A covered stroll in the rain is quite pleasant."))
+
+/datum/stressevent/eoratreegazeugly
+	timer = 5 MINUTES
+	stressadd = -2
+	desc = list(span_green("Gazing at the tree reminds me that I am worthy love."))

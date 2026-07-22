@@ -251,12 +251,10 @@
 
 	if(ishuman(owner))
 		var/mob/living/carbon/human/H = owner
-		// Ugly people might get hurt
+		// Ugly people might feel better after looking at the tree
 		if(HAS_TRAIT(H, TRAIT_UNSEEMLY) && prob(2))
-			to_chat(H, span_warning("The tree's beauty burns your eyes!"))
-			H.Dizzy(5)
-			H.blur_eyes(5)
-			H.adjustBruteLoss(10, 0)
+			to_chat(H, span_warning("Gazing at the tree reminds me that I am worthy of love."))
+			user.add_stress(/datum/stressevent/eoratreegazeugly)
 
 		// Beautiful people might get healed
 		else if(HAS_TRAIT(H, TRAIT_BEAUTIFUL) && prob(10))
